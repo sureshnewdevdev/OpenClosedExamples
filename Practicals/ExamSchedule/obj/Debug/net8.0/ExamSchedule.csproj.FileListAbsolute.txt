@@ -1,0 +1,12 @@
+C:\LPUEx\Practicals\ExamSchedule\bin\Debug\net8.0\ExamSchedule.dll
+C:\LPUEx\Practicals\ExamSchedule\bin\Debug\net8.0\ExamSchedule.exe
+C:\LPUEx\Practicals\ExamSchedule\bin\Debug\net8.0\ExamSchedule.deps.json
+C:\LPUEx\Practicals\ExamSchedule\bin\Debug\net8.0\ExamSchedule.runtimeconfig.json
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\ExamSchedule.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\ExamSchedule.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\ExamSchedule.AssemblyInfo.cs
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\ExamSchedule.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\ExamSchedule.dll
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\refint\ExamSchedule.dll
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\ExamSchedule.pdb
+C:\LPUEx\Practicals\ExamSchedule\obj\Debug\net8.0\ExamSchedule.genruntimeconfig.cache

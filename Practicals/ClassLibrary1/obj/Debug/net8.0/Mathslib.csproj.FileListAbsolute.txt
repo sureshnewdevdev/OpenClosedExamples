@@ -1,0 +1,15 @@
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\Mathslib.deps.json
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\Mathslib.dll
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\Mathslib.pdb
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\CommanLib.dll
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\CommanLib.pdb
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.csproj.AssemblyReference.cache
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.AssemblyInfo.cs
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.csproj.Up2Date
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.dll
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\refint\Mathslib.dll
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\Mathslib.pdb
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ref\Mathslib.dll

@@ -1,0 +1,15 @@
+C:\LPUEx\ProductSales\bin\Debug\net9.0\ProductSales.deps.json
+C:\LPUEx\ProductSales\bin\Debug\net9.0\ProductSales.dll
+C:\LPUEx\ProductSales\bin\Debug\net9.0\ProductSales.pdb
+C:\LPUEx\ProductSales\bin\Debug\net9.0\ModelsLib.dll
+C:\LPUEx\ProductSales\bin\Debug\net9.0\ModelsLib.pdb
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductSales.csproj.AssemblyReference.cache
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductSales.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductSales.AssemblyInfoInputs.cache
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductSales.AssemblyInfo.cs
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductSales.csproj.CoreCompileInputs.cache
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductS.42DCBE87.Up2Date
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductSales.dll
+C:\LPUEx\ProductSales\obj\Debug\net9.0\refint\ProductSales.dll
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ProductSales.pdb
+C:\LPUEx\ProductSales\obj\Debug\net9.0\ref\ProductSales.dll

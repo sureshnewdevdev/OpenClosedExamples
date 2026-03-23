@@ -1,0 +1,11 @@
+C:\LPUEx\ModelsLib\bin\Debug\net9.0\ModelsLib.deps.json
+C:\LPUEx\ModelsLib\bin\Debug\net9.0\ModelsLib.dll
+C:\LPUEx\ModelsLib\bin\Debug\net9.0\ModelsLib.pdb
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\ModelsLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\ModelsLib.AssemblyInfoInputs.cache
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\ModelsLib.AssemblyInfo.cs
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\ModelsLib.csproj.CoreCompileInputs.cache
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\ModelsLib.dll
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\refint\ModelsLib.dll
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\ModelsLib.pdb
+C:\LPUEx\ModelsLib\obj\Debug\net9.0\ref\ModelsLib.dll

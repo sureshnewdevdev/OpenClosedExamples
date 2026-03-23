@@ -1,0 +1,14 @@
+C:\LPUEx\Practicals\BasicsOfBasics\bin\Debug\net8.0\BasicsOfBasics.exe
+C:\LPUEx\Practicals\BasicsOfBasics\bin\Debug\net8.0\BasicsOfBasics.deps.json
+C:\LPUEx\Practicals\BasicsOfBasics\bin\Debug\net8.0\BasicsOfBasics.runtimeconfig.json
+C:\LPUEx\Practicals\BasicsOfBasics\bin\Debug\net8.0\BasicsOfBasics.dll
+C:\LPUEx\Practicals\BasicsOfBasics\bin\Debug\net8.0\BasicsOfBasics.pdb
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\BasicsOfBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\BasicsOfBasics.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\BasicsOfBasics.AssemblyInfo.cs
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\BasicsOfBasics.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\BasicsOfBasics.dll
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\refint\BasicsOfBasics.dll
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\BasicsOfBasics.pdb
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\BasicsOfBasics.genruntimeconfig.cache
+C:\LPUEx\Practicals\BasicsOfBasics\obj\Debug\net8.0\ref\BasicsOfBasics.dll

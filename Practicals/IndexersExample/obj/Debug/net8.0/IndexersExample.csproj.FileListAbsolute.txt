@@ -1,0 +1,14 @@
+C:\LPUEx\Practicals\IndexersExample\bin\Debug\net8.0\IndexersExample.exe
+C:\LPUEx\Practicals\IndexersExample\bin\Debug\net8.0\IndexersExample.deps.json
+C:\LPUEx\Practicals\IndexersExample\bin\Debug\net8.0\IndexersExample.runtimeconfig.json
+C:\LPUEx\Practicals\IndexersExample\bin\Debug\net8.0\IndexersExample.dll
+C:\LPUEx\Practicals\IndexersExample\bin\Debug\net8.0\IndexersExample.pdb
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\IndexersExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\IndexersExample.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\IndexersExample.AssemblyInfo.cs
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\IndexersExample.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\IndexersExample.dll
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\refint\IndexersExample.dll
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\IndexersExample.pdb
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\IndexersExample.genruntimeconfig.cache
+C:\LPUEx\Practicals\IndexersExample\obj\Debug\net8.0\ref\IndexersExample.dll

@@ -1,0 +1,11 @@
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\ClassLibrary1.deps.json
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\ClassLibrary1.dll
+C:\LPUEx\Practicals\ClassLibrary1\bin\Debug\net8.0\ClassLibrary1.pdb
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.AssemblyInfo.cs
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.dll
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\refint\ClassLibrary1.dll
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ClassLibrary1.pdb
+C:\LPUEx\Practicals\ClassLibrary1\obj\Debug\net8.0\ref\ClassLibrary1.dll

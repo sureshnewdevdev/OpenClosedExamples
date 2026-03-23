@@ -1,0 +1,14 @@
+C:\LPUEx\Practicals\MultipleInHeritanceExample\bin\Debug\net8.0\MultipleInHeritanceExample.exe
+C:\LPUEx\Practicals\MultipleInHeritanceExample\bin\Debug\net8.0\MultipleInHeritanceExample.deps.json
+C:\LPUEx\Practicals\MultipleInHeritanceExample\bin\Debug\net8.0\MultipleInHeritanceExample.runtimeconfig.json
+C:\LPUEx\Practicals\MultipleInHeritanceExample\bin\Debug\net8.0\MultipleInHeritanceExample.dll
+C:\LPUEx\Practicals\MultipleInHeritanceExample\bin\Debug\net8.0\MultipleInHeritanceExample.pdb
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\MultipleInHeritanceExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\MultipleInHeritanceExample.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\MultipleInHeritanceExample.AssemblyInfo.cs
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\MultipleInHeritanceExample.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\MultipleInHeritanceExample.dll
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\refint\MultipleInHeritanceExample.dll
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\MultipleInHeritanceExample.pdb
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\MultipleInHeritanceExample.genruntimeconfig.cache
+C:\LPUEx\Practicals\MultipleInHeritanceExample\obj\Debug\net8.0\ref\MultipleInHeritanceExample.dll

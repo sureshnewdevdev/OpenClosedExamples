@@ -1,0 +1,5 @@
+C:\LPUEx\Practicals\ScienceLib\obj\Debug\net8.0\ScienceLib.csproj.AssemblyReference.cache
+C:\LPUEx\Practicals\ScienceLib\obj\Debug\net8.0\ScienceLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\ScienceLib\obj\Debug\net8.0\ScienceLib.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\ScienceLib\obj\Debug\net8.0\ScienceLib.AssemblyInfo.cs
+C:\LPUEx\Practicals\ScienceLib\obj\Debug\net8.0\ScienceLib.csproj.CoreCompileInputs.cache

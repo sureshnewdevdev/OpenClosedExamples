@@ -1,0 +1,11 @@
+C:\LPUEx\Practicals\CommanLib\bin\Debug\net8.0\CommanLib.deps.json
+C:\LPUEx\Practicals\CommanLib\bin\Debug\net8.0\CommanLib.dll
+C:\LPUEx\Practicals\CommanLib\bin\Debug\net8.0\CommanLib.pdb
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\CommanLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\CommanLib.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\CommanLib.AssemblyInfo.cs
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\CommanLib.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\CommanLib.dll
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\refint\CommanLib.dll
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\CommanLib.pdb
+C:\LPUEx\Practicals\CommanLib\obj\Debug\net8.0\ref\CommanLib.dll

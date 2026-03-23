@@ -1,0 +1,11 @@
+C:\LPUEx\Practicals\Draft\bin\Debug\net8.0\Draft.deps.json
+C:\LPUEx\Practicals\Draft\bin\Debug\net8.0\Draft.dll
+C:\LPUEx\Practicals\Draft\bin\Debug\net8.0\Draft.pdb
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\Draft.GeneratedMSBuildEditorConfig.editorconfig
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\Draft.AssemblyInfoInputs.cache
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\Draft.AssemblyInfo.cs
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\Draft.csproj.CoreCompileInputs.cache
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\Draft.dll
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\refint\Draft.dll
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\Draft.pdb
+C:\LPUEx\Practicals\Draft\obj\Debug\net8.0\ref\Draft.dll
